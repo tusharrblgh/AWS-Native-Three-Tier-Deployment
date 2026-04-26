@@ -1,0 +1,11 @@
+aws_region      = "ap-south-1"
+project         = "aws-native-3tier"
+environment     = "prod"
+db_username     = "appadmin"
+db_password     = "ChangeThisPassword123!"
+container_image = "public.ecr.aws/nginx/nginx:latest"
+container_port  = 80
+
+enable_route53  = false
+domain_name     = ""
+hosted_zone_id  = ""

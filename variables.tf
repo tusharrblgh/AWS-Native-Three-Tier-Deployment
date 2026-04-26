@@ -1,0 +1,12 @@
+variable "aws_region" { type = string; default = "ap-south-1" }
+variable "project" { type = string; default = "aws-native-3tier" }
+variable "environment" { type = string; default = "prod" }
+variable "vpc_cidr" { type = string; default = "10.0.0.0/16" }
+variable "container_image" { type = string; default = "public.ecr.aws/nginx/nginx:latest" }
+variable "container_port" { type = number; default = 80 }
+variable "db_name" { type = string; default = "appdb" }
+variable "db_username" { type = string; default = "appadmin" }
+variable "db_password" { type = string; sensitive = true }
+variable "enable_route53" { type = bool; default = false }
+variable "domain_name" { type = string; default = "" }
+variable "hosted_zone_id" { type = string; default = "" }
